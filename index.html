@@ -1,627 +1,235 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Felix Okumo — Energy and Process Systems Engineer. MSc Ruhr University Bochum. Building data-driven engineering tools across energy systems, power markets, and industrial process design.">
-<title>Felix Okumo — Energy &amp; Process Systems Engineer</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Felix Okumo | Mechanical engineer</title>
+<meta name="description" content="Experience across machines, process plants and energy systems, from mining equipment in Ghana to energy modelling, plant design and battery storage in Germany.">
+<link rel="canonical" href="https://felixokumo.netlify.app/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://felixokumo.netlify.app/">
+<meta property="og:title" content="Felix Okumo | Mechanical engineer"><meta property="og:description" content="Experience across machines, process plants and energy systems, from mining equipment in Ghana to energy modelling, plant design and battery storage in Germany.">
+<meta property="og:image" content="https://felixokumo.netlify.app/assets/preview.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e3b40'/%3E%3Cpath d='M10 25V7h13v4h-8v4h7v4h-7v6z' fill='%23ff7a45'/%3E%3C/svg%3E">
 <style>
-:root {
-  --bg:      #F5F2EC;
-  --surf:    #FFFFFF;
-  --surf2:   #F0EDE6;
-  --bord:    #E0DBD2;
-  --ink:     #1A1F2E;
-  --ink2:    #44526A;
-  --ink3:    #8494A8;
-  --acc:     #1B4FD8;
-  --acc2:    #2563EB;
-  --acc-bg:  #EEF2FF;
-  --grn:     #15803D;
-  --grn-bg:  #F0FDF4;
-  --amb:     #D97706;
-  --amb-bg:  #FFFBEB;
-  --hero:    #141C2E;
-  --hero-t:  #E8EDF5;
-  --hero-t2: #8FA8BF;
-  --serif:   'DM Serif Display', serif;
-  --sans:    'DM Sans', sans-serif;
-  --mono:    'JetBrains Mono', monospace;
+@font-face{font-family:Figtree;src:url(assets/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{--petrol:#0e3b40;--deep:#0a2d31;--ink:#0c2b2f;--sun:#ff7a45;--white:#fff;--line:#bdd0cd;--teal:#1b6f73;--pale:#e2eeeb;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--ink);font:17px/1.55 Figtree,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}ul,ol{padding:0;list-style:none}
+a{color:inherit;text-underline-offset:3px}img,svg{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}.white :focus-visible,.sun :focus-visible{outline-color:var(--petrol)}
+.band{padding:clamp(48px,7vw,96px) max(20px,calc(50vw - 600px))}
+.petrol{background:var(--petrol);color:#fff}.deep{background:var(--deep);color:#fff}.sun{background:var(--pale)}
+h1{font-size:clamp(38px,6vw,76px);line-height:1.03;font-weight:800;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,48px);line-height:1.08;font-weight:800;letter-spacing:-.02em;text-wrap:balance;max-width:17em}
+h3{font-size:21px;line-height:1.25;font-weight:750;letter-spacing:-.005em}
+.lede{font-size:clamp(18px,1.6vw,20px);max-width:36em;margin-top:18px}
+.small{font-size:15px}
+nav{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:0 26px;background:var(--petrol);color:#fff;padding:8px max(20px,calc(50vw - 600px))}
+nav a{padding:10px 0;text-decoration:none}nav a:hover{text-decoration:underline}nav a:first-child{font-weight:800;margin-right:auto}
+button{font:600 15px/1 inherit;font-family:inherit;color:inherit;background:none;border:2px solid currentColor;min-height:44px;padding:0 14px;cursor:pointer}
+/* hero */
+.hero{padding-top:0;padding-bottom:0}
+.top{display:grid;grid-template-columns:minmax(0,1fr) clamp(260px,35vw,520px);gap:28px clamp(28px,5vw,70px);align-items:center;margin-right:calc(0px - max(20px,50vw - 600px))}.words{padding:32px 0}
+.top img{width:100%;height:clamp(300px,32vw,440px);object-fit:cover;object-position:50% 14%}
+.scene{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(20px,3vw,36px)}
+.scene a{text-decoration:none;display:block}.scene svg{width:100%;height:auto;overflow:visible}
+.scene b{display:block;font-size:clamp(16px,1.9vw,22px);line-height:1.2;padding:14px 8px 0 0}.scene a:hover b{text-decoration:underline}
+.scene span{display:block;font-size:15px;line-height:1.4;padding:4px 16px 30px 0}
+.dr *{vector-effect:non-scaling-stroke}.dr{stroke:#fff;stroke-width:2.2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.y{stroke:var(--sun)}.fy{fill:var(--sun);stroke:none}.fb{fill:var(--petrol)}.fw{fill:#fff}
+.flow{stroke:var(--sun);stroke-width:4;stroke-dasharray:2 14}
+/* fields */
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px clamp(32px,6vw,88px);align-items:center;margin-top:clamp(32px,4vw,56px)}
+.two p+p,.two h3+p{margin-top:12px}
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:26px;font-weight:650;font-size:15px;line-height:1.3}
+.path li{position:relative;padding-top:34px;padding-right:12px}
+.path li::before{content:"";position:absolute;top:4px;left:0;width:18px;height:18px;border-radius:50%;background:var(--petrol);z-index:1}
+.path li:nth-child(3)::before{background:var(--sun);box-shadow:0 0 0 4px var(--ink)}
+.path li:not(:last-child)::after{content:"";position:absolute;top:11px;left:0;right:0;height:4px;background:radial-gradient(circle,var(--petrol) 2px,transparent 2.5px) 0 0/14px 4px;animation:run 1s linear infinite}
+@keyframes run{to{background-position:14px 0}}
+.paused *,.paused *::after{animation-play-state:paused!important}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px 48px;margin-top:clamp(36px,5vw,64px)}
+.three p,.rows p{margin-top:8px}
+.plant{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 56px;margin-top:clamp(32px,4vw,52px);align-items:stretch}
+.unit{position:relative;background:#fff;padding:18px;display:grid;align-content:center;gap:6px}
+.unit svg{width:64px;height:64px;margin-bottom:6px}.unit .dr{stroke:var(--ink)}
+.unit.mine{background:var(--sun)}
+.unit:nth-child(1){grid-column:1;grid-row:1}.unit:nth-child(2){grid-column:1;grid-row:2}.unit:nth-child(n+3){grid-row:1/3}
+.unit.out{background:var(--petrol);color:#fff}.unit .big{font-size:clamp(28px,3vw,40px)}
+.unit:not(.out)::after{content:"";position:absolute;left:100%;top:calc(50% - 3px);width:56px;height:6px;background:radial-gradient(circle,var(--ink) 2.5px,transparent 3px) 0 0/14px 6px;animation:run .9s linear infinite}
+.big{font-size:clamp(30px,3.6vw,44px);line-height:1.05;font-weight:800;letter-spacing:-.02em}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:24px 40px;margin-top:32px}
+.facts div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.rows{margin-top:clamp(36px,5vw,64px);border-top:2px solid var(--ink)}
+.rows li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) minmax(0,.8fr);gap:8px 40px;padding:24px 0;border-bottom:1px solid var(--line)}
+.sun .rows li{border-color:#9dbab5}.rows p{margin:0}
+.tag{display:inline-block;background:var(--sun);color:var(--ink);font-weight:700;font-size:14px;padding:2px 10px;margin-bottom:8px}
+/* chart */
+.chart{position:relative;height:clamp(260px,32vw,400px);margin-top:36px;background:var(--pale)}.chart svg{width:100%;height:100%}
+.chart i{position:absolute;font-style:normal;font-weight:700;font-size:15px;transform:translate(-50%,50%);pointer-events:none}
+.scrub{background:var(--ink);color:#fff;padding:14px max(20px,calc(50vw - 600px)) 20px}
+.scrub input{width:100%;height:44px;margin:0;accent-color:var(--sun);cursor:pointer}
+.read{display:flex;flex-wrap:wrap;gap:2px 28px;font-variant-numeric:tabular-nums}.read b{min-width:9.5em}.read span{min-width:8em}
+/* experience */
+.jobs li{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:4px 40px;padding:26px 0;border-top:1px solid #3f6468}
+.jobs{margin-top:36px}.jobs p{max-width:44em}.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px 56px;margin-top:20px;padding-top:30px;border-top:2px solid var(--sun)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.btns a{padding:14px 20px;font-weight:700;text-decoration:none;border:2px solid currentColor}.btns a:first-child{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+@media(max-width:760px){
+ .top{grid-template-columns:minmax(0,1fr) 40vw;gap:18px;align-items:center}.top img{height:52vw;max-height:300px}.top h1{font-size:clamp(30px,8.6vw,44px)}.top .lede{margin-top:14px}.words{display:contents}.top h1{grid-column:1}.top img{grid-column:2;grid-row:1}.top .rest{grid-column:1/3;padding-right:20px}
+ .scene span{display:none}.scene b{font-size:15px;padding-bottom:26px}.dr{stroke-width:1.6}.flow{stroke-width:3;stroke-dasharray:1 8}
+ .two{grid-template-columns:minmax(0,1fr)}.two svg{max-width:360px;margin:auto}
+ .plant{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 14px}.unit:nth-child(1){grid-area:1/1}.unit:nth-child(2){grid-area:1/2}.unit:nth-child(3){grid-area:2/1/3/3}.unit:nth-child(4){grid-area:3/1/4/3}.unit:nth-child(5){grid-area:4/1/5/3}
+ .unit:not(.out)::after{left:calc(50% - 3px);top:100%;width:6px;height:36px;background:radial-gradient(circle,var(--ink) 2.5px,transparent 3px) 0 0/6px 12px;animation-name:down}
+ .rows li,.jobs li{grid-template-columns:minmax(0,1fr)}nav{gap:0 18px;position:static}.chart i{font-size:13px}nav a:not(:first-child){font-size:15px}.path{font-size:14px}
 }
-*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
-html { scroll-behavior:smooth; background:var(--bg); }
-body { font-family:var(--sans); color:var(--ink); line-height:1.65; font-size:15px; background:var(--bg); }
-::-webkit-scrollbar{width:4px;} ::-webkit-scrollbar-track{background:var(--bg);} ::-webkit-scrollbar-thumb{background:var(--bord);}
-img { display:block; max-width:100%; }
-a { color:inherit; }
-
-/* ── LAYOUT ───────────────────────────────────────────── */
-.container { max-width:1040px; margin:0 auto; padding:0 48px; }
-section { padding:72px 0; }
-.divider { height:1px; background:var(--bord); }
-.sec-label { font-family:var(--mono); font-size:9.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--acc2); margin-bottom:6px; }
-.sec-title { font-family:var(--serif); font-size:clamp(22px,2.8vw,32px); color:var(--ink); margin-bottom:20px; line-height:1.2; }
-
-/* ── NAV ──────────────────────────────────────────────── */
-nav {
-  position:fixed; top:0; left:0; right:0; z-index:100;
-  background:rgba(20,28,46,.97); backdrop-filter:blur(10px);
-  border-bottom:1px solid rgba(255,255,255,.07);
-  height:52px; display:flex; align-items:center; justify-content:space-between; padding:0 48px;
-}
-.nav-name { font-family:var(--serif); font-size:16px; color:#fff; text-decoration:none; }
-.nav-links { display:flex; gap:26px; align-items:center; }
-.nav-links a { font-family:var(--mono); font-size:10px; letter-spacing:.07em; text-transform:uppercase; color:rgba(255,255,255,.42); text-decoration:none; transition:color .18s; }
-.nav-links a:hover { color:#fff; }
-.nav-cta { font-family:var(--mono); font-size:10px; letter-spacing:.05em; background:var(--acc); color:#fff !important; padding:5px 14px; text-decoration:none; transition:background .18s; }
-.nav-cta:hover { background:var(--acc2) !important; }
-
-/* ── HERO ─────────────────────────────────────────────── */
-#hero {
-  background:var(--hero); padding:96px 0 80px;
-  position:relative; overflow:hidden;
-}
-#hero::before {
-  content:''; position:absolute; top:-200px; right:-200px;
-  width:560px; height:560px;
-  background:radial-gradient(circle,rgba(27,79,216,.09) 0%,transparent 68%);
-  pointer-events:none;
-}
-#hero::after {
-  content:''; position:absolute; bottom:0; left:0; right:0; height:2px;
-  background:linear-gradient(90deg,var(--acc) 0%,#60A5FA 50%,var(--grn) 100%);
-}
-.hero-grid { display:grid; grid-template-columns:1fr 220px; gap:52px; align-items:center; }
-
-/* Left */
-.hero-eyebrow { font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:#7BAFD4; margin-bottom:12px; }
-.hero-name { font-family:var(--serif); font-size:clamp(34px,5vw,58px); line-height:1.06; color:#fff; margin-bottom:6px; }
-.hero-name em { font-style:italic; color:#60A5FA; }
-.hero-role { font-family:var(--mono); font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:var(--hero-t2); margin-bottom:22px; }
-.hero-tagline { font-size:16.5px; color:rgba(255,255,255,.70); max-width:500px; line-height:1.75; margin-bottom:28px; font-weight:300; }
-.hero-tagline strong { color:rgba(255,255,255,.90); font-weight:400; }
-
-/* Buttons */
-.hero-ctas { display:flex; gap:9px; flex-wrap:wrap; margin-bottom:32px; }
-.btn { font-family:var(--mono); font-size:10px; letter-spacing:.06em; text-transform:uppercase; text-decoration:none; padding:9px 18px; transition:all .18s; display:inline-flex; align-items:center; gap:6px; }
-.btn-solid { background:var(--acc); color:#fff; }
-.btn-solid:hover { background:var(--acc2); }
-.btn-ghost { border:1px solid rgba(255,255,255,.18); color:rgba(255,255,255,.65); }
-.btn-ghost:hover { border-color:rgba(255,255,255,.45); color:#fff; }
-
-.focus-tags { display:flex; gap:6px; flex-wrap:wrap; }
-.ftag { font-family:var(--mono); font-size:9px; letter-spacing:.05em; color:rgba(255,255,255,.32); border:1px solid rgba(255,255,255,.09); padding:3px 9px; }
-
-/* Headshot — right side */
-.headshot-col { display:flex; flex-direction:column; align-items:center; gap:14px; }
-
-/*
-  HEADSHOT INSTRUCTIONS
-  ─────────────────────
-  To add your photo:
-  1. Save your photo as:  assets/headshot.jpg
-     (create an assets/ folder in the same repo)
-  2. Delete the <div class="hs-placeholder"> block below
-  3. Uncomment the <img> line
-*/
-.hs-ring {
-  width:188px; height:188px; border-radius:50%;
-  border:2px solid rgba(255,255,255,.12);
-  overflow:hidden; background:rgba(255,255,255,.04);
-  position:relative;
-}
-/* .hs-ring img { width:100%; height:100%; object-fit:cover; object-position:center top; } */
-.hs-placeholder {
-  width:100%; height:100%; display:flex; flex-direction:column;
-  align-items:center; justify-content:center; gap:8px;
-}
-.hs-placeholder svg { opacity:.22; }
-.hs-placeholder span { font-family:var(--mono); font-size:7.5px; color:rgba(255,255,255,.22); text-align:center; letter-spacing:.05em; line-height:1.6; }
-.hs-location { font-family:var(--mono); font-size:9px; letter-spacing:.05em; color:rgba(255,255,255,.28); text-align:center; line-height:1.65; }
-
-/* ── ABOUT ────────────────────────────────────────────── */
-#about { background:var(--surf); }
-.about-grid { display:grid; grid-template-columns:1.45fr 1fr; gap:52px; align-items:start; }
-.body-text { font-size:14.5px; color:var(--ink2); line-height:1.78; margin-bottom:16px; }
-.body-text:last-child { margin-bottom:0; }
-.body-text strong { color:var(--ink); font-weight:500; }
-
-/* Skills */
-.skills-grid { display:grid; grid-template-columns:1fr 1fr; gap:9px; }
-.sk-card { background:var(--surf2); border:1px solid var(--bord); border-left:2px solid var(--acc); padding:12px 14px; }
-.sk-cat { font-family:var(--mono); font-size:8px; letter-spacing:.08em; text-transform:uppercase; color:var(--acc2); margin-bottom:7px; }
-.sk-list { font-size:11.5px; color:var(--ink2); line-height:1.75; }
-.sk-card.full { grid-column:span 2; }
-.sk-inline { display:flex; flex-wrap:wrap; gap:3px 14px; font-size:11.5px; color:var(--ink2); }
-
-/* ── EXPERIENCE ───────────────────────────────────────── */
-#experience { background:var(--bg); }
-.exp-list { margin-top:4px; }
-.exp-item { display:grid; grid-template-columns:130px 1fr; gap:24px; padding:24px 0; border-bottom:1px solid var(--bord); }
-.exp-item:last-child { border-bottom:none; }
-.exp-period { font-family:var(--mono); font-size:9.5px; letter-spacing:.04em; color:var(--ink3); padding-top:3px; line-height:1.65; }
-.exp-role { font-size:15px; color:var(--ink); font-weight:500; margin-bottom:2px; }
-.exp-co { font-family:var(--mono); font-size:10px; letter-spacing:.04em; color:var(--acc2); margin-bottom:10px; }
-.exp-desc { font-size:13px; color:var(--ink2); line-height:1.7; }
-.exp-tags { display:flex; gap:5px; flex-wrap:wrap; margin-top:10px; }
-.etag { font-family:var(--mono); font-size:8px; letter-spacing:.04em; padding:2px 7px; border:1px solid var(--bord); color:var(--ink3); background:var(--surf); }
-
-/* ── PROJECTS ─────────────────────────────────────────── */
-#projects { background:var(--surf); }
-.projects-top { display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:28px; }
-.proj-note { font-family:var(--mono); font-size:10px; color:var(--ink3); letter-spacing:.05em; }
-
-.pcard {
-  background:var(--surf); border:1px solid var(--bord);
-  margin-bottom:16px; display:grid; grid-template-columns:1fr 148px;
-  transition:box-shadow .2s, border-color .2s;
-  text-decoration:none; color:inherit;
-  position:relative; overflow:hidden;
-}
-.pcard::before { content:''; position:absolute; left:0; top:0; bottom:0; width:3px; background:var(--acc); }
-.pcard:hover { box-shadow:0 6px 24px rgba(0,0,0,.08); border-color:var(--acc); }
-.pcard.dim { opacity:.5; pointer-events:none; }
-.pcard.dim::before { background:var(--bord); }
-
-.pcard-body { padding:22px 24px; }
-.pcard-num { font-family:var(--mono); font-size:9px; letter-spacing:.10em; text-transform:uppercase; color:var(--acc2); margin-bottom:4px; }
-.pcard-title { font-family:var(--serif); font-size:21px; color:var(--ink); line-height:1.2; margin-bottom:8px; }
-.pcard-desc { font-size:13px; color:var(--ink2); line-height:1.65; max-width:500px; margin-bottom:14px; }
-.pcard-kpis { display:flex; gap:5px; flex-wrap:wrap; margin-bottom:13px; }
-.pill { font-family:var(--mono); font-size:8.5px; letter-spacing:.04em; padding:3px 8px; border:1px solid var(--bord); color:var(--ink2); background:var(--surf2); }
-.pill.a { border-color:#BFCFFA; color:var(--acc2); background:var(--acc-bg); }
-.pill.g { border-color:#86EFAC; color:var(--grn); background:var(--grn-bg); }
-.pill.m { border-color:#FCD34D; color:var(--amb); background:var(--amb-bg); }
-.pcard-tools { display:flex; gap:4px; flex-wrap:wrap; }
-.tool { font-family:var(--mono); font-size:7.5px; letter-spacing:.04em; background:var(--ink); color:#fff; padding:2px 5px; }
-
-.pcard-side { padding:22px 20px 22px 0; display:flex; flex-direction:column; align-items:flex-end; justify-content:space-between; }
-.pcard-links { display:flex; flex-direction:column; gap:6px; align-items:flex-end; }
-.plink { font-family:var(--mono); font-size:9px; letter-spacing:.05em; text-transform:uppercase; text-decoration:none; padding:5px 10px; transition:all .18s; display:flex; align-items:center; gap:5px; }
-.plink.p { background:var(--acc); color:#fff; }
-.plink.p:hover { background:var(--acc2); }
-.plink.s { border:1px solid var(--bord); color:var(--ink2); }
-.plink.s:hover { border-color:var(--ink); color:var(--ink); }
-.pcard-status { font-family:var(--mono); font-size:7.5px; letter-spacing:.06em; text-transform:uppercase; padding:2px 7px; }
-.status-done { color:var(--grn); border:1px solid #86EFAC; background:var(--grn-bg); }
-.status-wip  { color:var(--ink3); border:1px solid var(--bord); }
-
-/* Placeholder card */
-.pcard-cs { padding:22px 24px; grid-column:1/-1; display:flex; align-items:center; gap:18px; }
-.cs-n { font-family:var(--mono); font-size:11px; letter-spacing:.10em; color:var(--ink3); }
-.cs-t { font-size:13px; color:var(--ink3); }
-.cs-t strong { font-size:14.5px; color:var(--ink2); font-weight:400; display:block; margin-bottom:2px; }
-
-/* ── CERTS ────────────────────────────────────────────── */
-#certs { background:var(--bg); }
-.edu-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:20px; }
-.edu-card { background:var(--surf); border:1px solid var(--bord); border-left:2px solid var(--acc); padding:14px 16px; }
-.edu-card.grn { border-left-color:var(--grn); }
-.edu-deg { font-family:var(--mono); font-size:8.5px; letter-spacing:.07em; text-transform:uppercase; color:var(--acc2); margin-bottom:6px; }
-.edu-card.grn .edu-deg { color:var(--grn); }
-.edu-detail { font-size:13px; color:var(--ink2); line-height:1.7; }
-.edu-detail strong { color:var(--ink); font-weight:500; }
-.certs-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:9px; }
-.cert { background:var(--surf); border:1px solid var(--bord); padding:12px 14px; }
-.cert-name { font-size:12.5px; color:var(--ink); font-weight:500; margin-bottom:3px; line-height:1.4; }
-.cert-org { font-family:var(--mono); font-size:8.5px; letter-spacing:.04em; color:var(--ink3); }
-
-/* ── CONTACT ──────────────────────────────────────────── */
-#contact { background:var(--hero); padding:64px 0; }
-.contact-grid { display:grid; grid-template-columns:1.2fr 1fr; gap:52px; align-items:center; }
-.c-label { font-family:var(--mono); font-size:9.5px; letter-spacing:.12em; text-transform:uppercase; color:#7BAFD4; margin-bottom:6px; }
-.c-title { font-family:var(--serif); font-size:30px; color:#fff; margin-bottom:12px; }
-.c-text { font-size:14px; color:var(--hero-t2); line-height:1.75; margin-bottom:20px; }
-.c-detail { display:flex; align-items:center; gap:10px; font-family:var(--mono); font-size:10.5px; color:var(--hero-t2); margin-bottom:8px; text-decoration:none; transition:color .18s; }
-.c-detail:hover { color:#fff; }
-.c-icon { width:28px; height:28px; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.09); display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:11px; }
-.c-actions { display:flex; flex-direction:column; gap:8px; align-items:flex-start; }
-.ca { font-family:var(--mono); font-size:10px; letter-spacing:.06em; text-transform:uppercase; text-decoration:none; padding:9px 18px; transition:all .18s; display:inline-flex; align-items:center; gap:7px; }
-.ca-solid { background:var(--acc); color:#fff; }
-.ca-solid:hover { background:var(--acc2); }
-.ca-out { border:1px solid rgba(255,255,255,.15); color:rgba(255,255,255,.65); }
-.ca-out:hover { border-color:rgba(255,255,255,.4); color:#fff; }
-
-/* ── FOOTER ───────────────────────────────────────────── */
-footer { background:#0E1520; padding:18px 48px; display:flex; justify-content:space-between; align-items:center; border-top:1px solid rgba(255,255,255,.05); }
-.foot-l { font-family:var(--mono); font-size:9px; color:rgba(255,255,255,.2); }
-.foot-r { font-family:var(--mono); font-size:9px; color:rgba(255,255,255,.22); text-decoration:none; transition:color .18s; }
-.foot-r:hover { color:rgba(255,255,255,.6); }
-
-/* Fade-in */
-.fade-up { opacity:0; transform:translateY(14px); transition:opacity .48s ease, transform .48s ease; }
-.fade-up.visible { opacity:1; transform:none; }
-
-/* ── RESPONSIVE ───────────────────────────────────────── */
-@media(max-width:820px){
-  nav{padding:0 24px;} .nav-links{display:none;}
-  .container{padding:0 24px;}
-  .hero-grid{grid-template-columns:1fr;} .headshot-col{display:none;}
-  .about-grid{grid-template-columns:1fr; gap:28px;}
-  .exp-item{grid-template-columns:1fr; gap:4px;}
-  .exp-period{padding-top:0;}
-  .pcard{grid-template-columns:1fr;}
-  .pcard-side{flex-direction:row; padding:0 18px 18px; align-items:center;}
-  .certs-grid{grid-template-columns:1fr 1fr;}
-  .contact-grid{grid-template-columns:1fr;}
-  footer{padding:16px 24px; flex-direction:column; gap:6px; align-items:flex-start;}
-}
+@keyframes down{to{background-position:0 12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<nav aria-label="Main"><a href="#top">Felix Okumo</a><a href="#projects">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a><button id="play" type="button">Pause animation</button></nav>
 
-<!-- ── NAV ──────────────────────────────────────────────── -->
-<nav>
-  <a class="nav-name" href="#hero">Felix Okumo</a>
-  <div class="nav-links">
-    <a href="#about">About</a>
-    <a href="#experience">Experience</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-    <a class="nav-cta" href="https://github.com/felixokumo1-stack" target="_blank">↗ GitHub</a>
-  </div>
-</nav>
+<header class="band petrol hero" id="top">
+ <div class="top">
+  <div class="words"><h1 id="head">Mechanical engineer</h1>
+  <div class="rest"><p class="lede" id="intro">Experience across machines, process plants and energy systems: from mining equipment and an LPG terminal in Ghana to energy modelling, plant design and battery storage in Germany.</p></div></div>
+  <img src="assets/headshot.jpg" width="640" height="800" alt="Portrait of Felix Okumo">
+ </div>
+ <div class="scene">
+  <a href="#projects"><svg class="dr" viewBox="0 0 400 350" role="img" aria-label="Cutaway of a four-stroke engine with a moving piston and crankshaft">
+   <circle cx="180" cy="238" r="82"/><circle cx="180" cy="238" r="70" stroke-dasharray="3 9"/>
+   <rect id="gas" class="fy" x="131" y="40" width="98" height="40"/>
+   <path d="M122 215V36H238V215M131 190V40H229V190M122 60H104M122 80H104M122 100H104M122 120H104M238 80H256M238 100H256M238 120H256"/>
+   <g id="vin"><path d="M155 10V36M143 40H167"/></g><g id="vex"><path d="M205 10V36M193 40H217"/></g>
+   <path id="rod" stroke-width="7"/><g id="pis"><rect class="fb" x="132" y="0" width="96" height="48"/><path d="M132 9H228M132 17H228"/><circle class="fw" cx="180" cy="32" r="6"/></g>
+   <path id="web" stroke-width="12"/><circle class="fw" cx="180" cy="238" r="9"/><circle id="pin" class="fb" r="9"/>
+   <path d="M0 338H400M60 338V320H300V338"/><path d="M238 50H300V90H400"/><path class="flow f" d="M238 50H300V90H400"/></svg><b>Machines</b><span>Diagnosis, testing, maintenance and design</span></a>
+  <a href="#process"><svg class="dr" viewBox="0 0 400 350" role="img" aria-label="Process plant with a heat exchanger, a distillation column, a pump and an electrolyser">
+   <path d="M0 90H45M105 90H170M210 40V18H290V130M210 306V318H116M76 288V120"/><path class="flow f" d="M0 90H45M105 90H170M210 306V318H116M76 288V120"/><path class="flow r" d="M210 40V18H290V130"/>
+   <circle class="fb" cx="75" cy="90" r="30"/><path d="M45 90H58L68 74L82 106L92 90H105"/>
+   <path class="fb" d="M170 60Q170 38 210 38T250 60V286Q250 308 210 308T170 286Z"/><path d="M170 90H232M250 120H188M170 150H232M250 180H188M170 210H232"/>
+   <g clip-path="url(#cc)"><path id="liq" class="fy"/></g><clipPath id="cc"><path d="M172 60V286Q172 306 210 306T248 286V60Z"/></clipPath>
+   <circle class="fb" cx="88" cy="310" r="27"/><g id="vane"><path d="M88 310L88 290M88 310L105 320M88 310L71 320"/></g>
+   <rect class="fb" x="272" y="130" width="96" height="90"/><path d="M284 130V220M296 130V220M308 130V220M320 130V220M332 130V220M344 130V220M356 130V220"/><path d="M368 175H400"/><path class="flow r" d="M368 175H400"/>
+   <path d="M0 338H400M282 220V338M358 220V338"/></svg><b>Process plants</b><span>Simulation, balances, heat integration and cost</span></a>
+  <a href="#energy"><svg class="dr" viewBox="0 0 400 350" role="img" aria-label="Wind turbine, solar panel and battery connected to one cable">
+   <path d="M0 175H60V300H300M168 300V338"/><path class="flow r" d="M0 175H60V300H300"/>
+   <path class="fb" d="M190 338L196 122H208L214 338Z"/><g id="rot"><path class="fb" d="M0 0Q12 -26 3 -112Q-9 -40 0 0ZM0 0Q12 -26 3 -112Q-9 -40 0 0Z"/><path class="fb" transform="rotate(120)" d="M0 0Q12 -26 3 -112Q-9 -40 0 0Z"/><path class="fb" transform="rotate(240)" d="M0 0Q12 -26 3 -112Q-9 -40 0 0Z"/><circle class="fw" r="7"/></g>
+   <path class="fb" d="M84 268L104 212H182L162 268Z"/><path d="M110 268L130 212M136 268L156 212M91 249H169M98 230H175M122 268V338"/>
+   <rect class="fb" x="300" y="224" width="84" height="104"/><path d="M314 224V212H332V224M352 224V212H370V224"/><rect id="bat" class="fy" x="307" width="70"/>
+   <path d="M0 338H400"/></svg><b>Energy systems</b><span>Wind, solar, storage and power markets</span></a>
+ </div>
+</header>
 
-<!-- ── HERO ─────────────────────────────────────────────── -->
-<section id="hero">
-<div class="container">
-  <div class="hero-grid">
-
-    <!-- Text -->
-    <div>
-      <div class="hero-eyebrow">Engineering Portfolio</div>
-      <h1 class="hero-name">Felix Okumo<br><em>Energy &amp; Process<br>Systems Engineer</em></h1>
-      <div class="hero-role">MSc · Sustainable Energy &amp; Process Systems · Ruhr University Bochum</div>
-      <p class="hero-tagline">
-        Building <strong>data-driven engineering tools at the intersection of energy systems and industrial process design</strong>
-        — from off-grid microgrid optimisation in West Africa to power market simulation in Europe.
-        Every project starts with a real question and ends with a number you can defend.
-      </p>
-      <div class="hero-ctas">
-        <a class="btn btn-solid" href="#projects">↓ View Projects</a>
-        <a class="btn btn-ghost" href="mailto:felix.1.okumo@gmail.com">✉ Get in Touch</a>
-        <a class="btn btn-ghost" href="https://linkedin.com/in/felix-okumo" target="_blank">↗ LinkedIn</a>
-      </div>
-      <div class="focus-tags">
-        <span class="ftag">Hybrid Microgrids</span>
-        <span class="ftag">PV Investment Analysis</span>
-        <span class="ftag">Power Systems &amp; Markets</span>
-        <span class="ftag">Techno-Economic Modelling</span>
-        <span class="ftag">Industrial Decarbonisation</span>
-        <span class="ftag">Process &amp; Circular Engineering</span>
-        <span class="ftag">Energy Access · West Africa</span>
-      </div>
-    </div>
-
-    <!-- Headshot -->
-    <div class="headshot-col">
-      <div class="hs-ring">
-        <!--
-          ADD YOUR PHOTO:
-          1. Create folder:  assets/
-          2. Save photo as:  assets/headshot.jpg
-          3. Delete the hs-placeholder div below
-          4. Uncomment the next line:
-        -->
-        <img src="assets/headshot.jpg" alt="Felix Okumo">
-        
-          <svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="26" cy="20" r="9" stroke="white" stroke-width="1.5"/>
-            <path d="M6 46c0-11 9-20 20-20s20 9 20 20" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
-          </svg>
-          <span>Add assets/<br>headshot.jpg</span>
-        </div>
-      </div>
-      <div class="hs-location">Bochum, Germany<br>From Tarkwa, Ghana</div>
-    </div>
-
-  </div>
-</div>
+<main>
+<section class="band white" id="projects">
+ <h2>Machines I have repaired, tested and designed</h2>
+ <div class="two">
+  <div><h3>Bringing machine health data into a mine’s dispatch system</h3>
+   <p>The dispatch team at a large gold mine wanted health data from its mining machines, but the two systems communicated differently.</p>
+   <p>I studied both designs, worked through the faults with the dispatch team and designed a new communication harness that linked them.</p>
+   <ol class="path"><li>Mining machine</li><li>Telematics device</li><li>My harness</li><li>Dispatch system</li></ol></div>
+  <figure><svg id="gear" viewBox="-130 -130 260 260" role="img" aria-label="Turning planetary gear set with a sun gear, three planet gears and a fixed ring"></svg>
+   <figcaption class="small"><b>Shea butter kneading machine, bachelor’s project.</b> I designed a planetary-gear mixer to replace hand kneading in northern Ghana. It was a design study and was not built. The gears here show the principle.</figcaption></figure>
+ </div>
+ <div class="three">
+  <div><h3>Engines and hydraulics</h3><p>Diagnosed engine, powertrain and hydraulic faults on Caterpillar equipment. Ran blow-by and live engine tests, on machines and on the test rig.</p></div>
+  <div><h3>Overhaul and inspection</h3><p>Took part in engine overhauls from disassembly to assembly. Inspected parts with magnetic particle, dye penetrant, eddy current and visual testing.</p></div>
+  <div><h3>Pumps and pressure equipment</h3><p>Co-designed and ran the maintenance and monitoring programme for pumps, pipelines and pressure vessels at an LPG terminal.</p></div>
+ </div>
 </section>
 
-<div class="divider"></div>
-
-<!-- ── ABOUT ─────────────────────────────────────────────── -->
-<section id="about">
-<div class="container fade-up">
-  <div class="about-grid">
-
-    <div>
-      <div class="sec-label">About</div>
-      <h2 class="sec-title">From mine sites in Ghana<br>to energy systems in Germany</h2>
-      <p class="body-text">
-        I am a mechanical engineer from Tarkwa, Ghana, completing an MSc in Sustainable
-        Energy Systems and Circular Process Engineering at Ruhr University Bochum. Before
-        Bochum, I spent four years in industry — maintaining LPG infrastructure at Quantum
-        Logistics and deploying Caterpillar telematics systems at Gold Fields Tarkwa Mine,
-        one of West Africa's largest open-pit gold operations.
-      </p>
-      <p class="body-text">
-        That background gives me something most energy modellers lack: I have worked in
-        environments where <strong>equipment failure costs tens of thousands of dollars per
-        hour</strong> — where data systems either work reliably or they do not. I carry that
-        instinct for operational accountability into every model I build.
-      </p>
-      <p class="body-text">
-        The move into sustainable energy was deliberate, and it connects naturally to the
-        process engineering side of my MSc. Modern industries are fundamentally energy systems
-        embedded within industrial processes — decarbonising them requires both. I apply the
-        same rigour to all of it: <strong>real data, clear constraints, quantifiable
-        outcomes</strong>. The projects here span renewable energy systems, power market
-        modelling, and the technical foundations of circular industrial design. All work is
-        version-controlled and openly published on GitHub.
-      </p>
-    </div>
-
-    <div>
-      <div class="skills-grid">
-        <div class="sk-card">
-          <div class="sk-cat">Simulation</div>
-          <div class="sk-list">HOMER Pro · pvlib<br>PVGIS / ERA5<br>NREL SAM<br>windpowerlib</div>
-        </div>
-        <div class="sk-card">
-          <div class="sk-cat">Data &amp; Analytics</div>
-          <div class="sk-list">Python · pandas<br>numpy · matplotlib<br>Power BI · Excel<br>Time-series analysis</div>
-        </div>
-        <div class="sk-card">
-          <div class="sk-cat">Financial</div>
-          <div class="sk-list">LCOE · NPV · IRR<br>DCF modelling<br>Sensitivity analysis<br>EEG 2023</div>
-        </div>
-        <div class="sk-card">
-          <div class="sk-cat">Process &amp; Industrial</div>
-          <div class="sk-list">Process modelling<br>Condition monitoring<br>CAT ET · VisionLink<br>KPI frameworks</div>
-        </div>
-        <div class="sk-card full">
-          <div class="sk-cat">Engineering Tools &amp; Standards</div>
-          <div class="sk-inline">
-            <span>SolidWorks</span><span>AutoCAD</span><span>Git / GitHub</span>
-            <span>Jupyter</span><span>VS Code</span><span>IEC 62257</span>
-            <span>IEC 61400-1</span><span>IEA MTF</span><span>IRENA</span><span>ESMAP</span>
-          </div>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</div>
+<section class="band sun" id="process">
+ <h2>Process plants, from first balance to cost</h2>
+ <p class="lede">A plant that turns captured CO₂ and renewable power into methanol, designed by a team of four in Aspen Plus. The orange unit was my part: electrolysis, plus the cost analysis of the whole plant.</p>
+ <div class="plant">
+  <div class="unit mine"><svg class="dr" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 12H56V52H8ZM18 12V52M27 12V52M37 12V52M46 12V52"/></svg><h3>Electrolysis</h3><p class="small">50.8 kWh per kg of hydrogen</p></div>
+  <div class="unit"><svg class="dr" viewBox="0 0 64 64" aria-hidden="true"><path d="M20 14Q20 6 32 6T44 14V50Q44 58 32 58T20 50ZM20 22L44 34M44 22L20 34M20 34L44 46M44 34L20 46"/></svg><h3>CO₂ capture</h3><p class="small">Amine absorption</p></div>
+  <div class="unit"><svg class="dr" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 32Q8 18 18 18H46Q56 18 56 32T46 46H18Q8 46 8 32ZM18 26H46M18 32H46M18 38H46M4 32H8M56 32H60"/></svg><h3>Methanol synthesis</h3><p class="small">Unreacted gas is recycled</p></div>
+  <div class="unit"><svg class="dr" viewBox="0 0 64 64" aria-hidden="true"><path d="M22 14Q22 5 32 5T42 14V50Q42 59 32 59T22 50ZM22 18H37M42 26H27M22 34H37M42 42H27"/></svg><h3>Distillation</h3><p class="small">Grade AA purity</p></div>
+  <div class="unit out"><p class="big">276,000 t</p><p>methanol a year, with 89.8% of the carbon used</p></div>
+ </div>
+ <p class="lede">Power price decides the result. Methanol costs €1,640 per tonne at €60/MWh, and about €1,003 with €25/MWh power, oxygen sales and a heat pump.</p>
+ <ul class="rows">
+  <li><h3>Electricity or hydrogen for industrial heat?</h3><p>For low-temperature steam, electric heat beats gas by 2040: €87.2 against €94.5 per MWh. Carbon and power prices matter more than the hydrogen price.</p><p class="small">Lead author, team of four. Chair of Energy Systems and Energy Economics, Ruhr University Bochum</p></li>
+  <li><h3>Aviation fuel from cement plant CO₂</h3><p>I built the mass and energy balances for three plant designs. Joining the plants saves energy, but does not cut direct fossil carbon.</p><p class="small">Sole owner of the system model and life cycle inventory. Circular Process Engineering, Ruhr University Bochum</p></li>
+  <li><h3><span class="tag">In progress</span><br>Biomass heat and power plant</h3><p>A 5 MW plant for heat and electricity. A dual fluidised bed gasifier turns biomass into gas, which is cleaned and burned in an engine. Recovered heat makes the steam. The cost analysis comes next.</p><p class="small">Aspen Plus</p></li>
+ </ul>
 </section>
 
-<div class="divider"></div>
-
-<!-- ── EXPERIENCE ─────────────────────────────────────────── -->
-<section id="experience">
-<div class="container fade-up">
-  <div class="sec-label">Experience</div>
-  <h2 class="sec-title">Professional Background</h2>
-
-  <div class="exp-list">
-
-    <div class="exp-item">
-      <div class="exp-period">Mar 2023<br>Jun 2025</div>
-      <div>
-        <div class="exp-role">Field Service Engineer — Product Link &amp; Telematics</div>
-        <div class="exp-co">Mantrac Ghana Ltd (Caterpillar) · Gold Fields Tarkwa Mine</div>
-        <p class="exp-desc">Led installation and cross-platform integration of Caterpillar Product Link telematics across large mining fleets at one of West Africa's largest gold mines. Built Power BI dashboards tracking equipment availability, fuel efficiency, utilisation, and fault trends. Performed data-driven failure pattern analysis supporting maintenance decisions at industrial scale.</p>
-        <div class="exp-tags">
-          <span class="etag">CAT ET</span><span class="etag">VisionLink</span>
-          <span class="etag">Power BI</span><span class="etag">Fleet telematics</span>
-          <span class="etag">Failure analysis</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="exp-item">
-      <div class="exp-period">Jul 2021<br>Mar 2023</div>
-      <div>
-        <div class="exp-role">Maintenance Officer</div>
-        <div class="exp-co">Quantum LPG Logistics Limited · Tema, Ghana</div>
-        <p class="exp-desc">Managed predictive maintenance and condition monitoring for LPG pipelines, pumps, and pressure vessels. Designed KPI-based maintenance performance frameworks, reducing operational costs by ~15% through data-driven scheduling. Maintained full documentation in Alfresco DMS.</p>
-        <div class="exp-tags">
-          <span class="etag">Condition monitoring</span><span class="etag">Pressure vessels</span>
-          <span class="etag">KPI frameworks</span><span class="etag">~15% OpEx reduction</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="exp-item">
-      <div class="exp-period">Mar 2023<br>Jul 2023</div>
-      <div>
-        <div class="exp-role">Data Analyst (Volunteer)</div>
-        <div class="exp-co">Student Energy · Team OCO (Virtual)</div>
-        <p class="exp-desc">Analysed industrial companies across hard-to-abate sectors to identify decarbonisation opportunities. Developed KPI reports supporting stakeholder engagement in voluntary carbon markets.</p>
-        <div class="exp-tags">
-          <span class="etag">Decarbonisation</span><span class="etag">Carbon markets</span>
-          <span class="etag">Industrial analysis</span>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</div>
+<section class="white" id="energy">
+ <div class="band" style="padding-bottom:0"><h2>Energy systems that hold up hour by hour</h2>
+ <p class="lede">An off-grid microgrid for 500 households in Ada East, Ghana. I compared 1,730 designs, then built a second model of all 8,760 hours in a year. The two agree on cost within 2.5%.</p>
+ <dl class="facts"><div><dt>renewable electricity</dt><dd class="big">97.6%</dd></div><div><dt>cheaper per kWh than diesel alone</dt><dd class="big">63%</dd></div><div><dt>per kWh over the system’s life</dt><dd class="big">€0.227</dd></div></dl></div>
+ <div class="chart" id="chart"></div>
+ <div class="scrub"><label for="hour" class="small">Move through four modelled July days</label><input id="hour" type="range" min="0" max="95" value="14"><p class="read" id="read"></p></div>
+ <div class="band" style="padding-top:28px"><p><a href="https://microgrid-adafoah.netlify.app"><b>Open the microgrid project</b></a></p>
+ <ul class="rows" style="margin-top:36px">
+  <li><h3>Rooftop solar investment in Bochum</h3><p>Should a business put 500 kWp of solar on its warehouse roof? Yes: an 18.94% return and payback in 5.3 years.</p><p><a href="https://felix-pv-investment-dashboard.netlify.app">Open the dashboard</a></p></li>
+  <li><h3>German power market simulator</h3><p>Which plant sets the electricity price? Try 10 scenarios with 40 generation blocks and an adjustable carbon price.</p><p><a href="https://eupowermarket.netlify.app">Open the simulator</a></p></li>
+  <li><h3>What Europe pays for a tonne of CO₂</h3><p>How has the EU carbon price moved since 2021? It fell by about half from early 2022 to early 2024, then recovered to about €80 in 2026, based on 1,291 official auctions.</p><p><a href="https://eu-ets-carbon-price-analysis.netlify.app">Open the analysis</a></p></li>
+  <li><h3>Lowest-cost heat and power for homes</h3><p>How far can a German house cut its CO₂? Renovated homes reach 70%, and old ones only 50%.</p><p class="small">Team of four. Operations Research for Energy System Applications, Ruhr University Bochum</p></li>
+  <li><h3><span class="tag">In progress</span><br>Repower-to-Hybrid</h3><p>Planning the future of an old wind farm: what should replace turbines near the end of their life, using the same site and grid connection?</p><p class="small">Independent project</p></li>
+ </ul></div>
 </section>
 
-<div class="divider"></div>
-
-<!-- ── PROJECTS ───────────────────────────────────────────── -->
-<section id="projects">
-<div class="container fade-up">
-
-  <div class="projects-top">
-    <div>
-      <div class="sec-label">Work</div>
-      <h2 class="sec-title" style="margin-bottom:0;">Engineering Projects</h2>
-    </div>
-    <div class="proj-note">3 completed · more in progress</div>
-  </div>
-
-  <!-- PROJECT 01 — PV Dashboard -->
-  <a class="pcard" href="https://felix-pv-investment-dashboard.netlify.app/" target="_blank">
-    <div class="pcard-body">
-      <div class="pcard-num">Project 01 // Renewable Energy · Germany</div>
-      <div class="pcard-title">Commercial PV Investment Analysis<br>500 kWp Rooftop · Bochum</div>
-      <p class="pcard-desc">Techno-economic feasibility study for a 500 kWp commercial rooftop PV system in Bochum. Hourly yield simulation using pvlib and PVGIS climate data, DCF financial modelling under EEG 2023, three investment scenarios, and an interactive investor dashboard.</p>
-      <div class="pcard-kpis">
-        <span class="pill a">IRR 18.94%</span>
-        <span class="pill g">LCOE 9.84 ct/kWh</span>
-        <span class="pill a">NPV €538k</span>
-        <span class="pill">5.3yr Payback</span>
-        <span class="pill m">EEG 2023</span>
-      </div>
-      <div class="pcard-tools">
-        <span class="tool">Python</span><span class="tool">pvlib</span>
-        <span class="tool">PVGIS</span><span class="tool">EEG 2023</span>
-        <span class="tool">Chart.js</span><span class="tool">HTML/CSS</span>
-      </div>
-    </div>
-    <div class="pcard-side">
-      <div class="pcard-links">
-        <span class="plink p">↗ Live dashboard</span>
-        <a class="plink s" href="https://github.com/felixokumo1-stack" target="_blank" onclick="event.stopPropagation()">⌥ GitHub</a>
-      </div>
-      <div class="pcard-status status-done">Complete</div>
-    </div>
-  </a>
-
-  <!-- PROJECT 02 — Microgrid Ghana -->
-  <a class="pcard" href="https://microgrid-adafoah.netlify.app/" target="_blank">
-    <div class="pcard-body">
-      <div class="pcard-num">Project 02 // Renewable Energy · Ghana</div>
-      <div class="pcard-title">Off-Grid Hybrid Microgrid Design<br>Ada East, Ghana</div>
-      <p class="pcard-desc">Full feasibility study for a PV-wind-battery-diesel hybrid system serving 500 households on a Volta estuary island. Seven-phase workflow: IEA MTF load profiling, PVGIS/ERA5 resource assessment, HOMER Pro optimisation across 1,730 simulations, Python dispatch verification, and complete techno-economic analysis.</p>
-      <div class="pcard-kpis">
-        <span class="pill a">LCOE €0.227/kWh</span>
-        <span class="pill g">97.6% Renewable</span>
-        <span class="pill a">€423k CAPEX</span>
-        <span class="pill">4.7yr Payback</span>
-        <span class="pill g">0.00% LPSP</span>
-      </div>
-      <div class="pcard-tools">
-        <span class="tool">HOMER Pro</span><span class="tool">Python</span>
-        <span class="tool">PVGIS ERA5</span><span class="tool">windpowerlib</span>
-        <span class="tool">IEC 62257</span><span class="tool">pandas</span>
-      </div>
-    </div>
-    <div class="pcard-side">
-      <div class="pcard-links">
-        <span class="plink p">↗ View project</span>
-        <a class="plink s" href="https://github.com/felixokumo1-stack/microgrid-adafoah-ghana.git" target="_blank" onclick="event.stopPropagation()">⌥ GitHub</a>
-      </div>
-      <div class="pcard-status status-done">Complete</div>
-    </div>
-  </a>
-
-  <!-- PROJECT 03 — Power Market Simulator -->
-  <a class="pcard" href="https://eupowermarket.netlify.app/" target="_blank">
-    <div class="pcard-body">
-      <div class="pcard-num">Project 03 // Power Systems &amp; Markets · Europe</div>
-      <div class="pcard-title">European Power Market Simulator<br>Merit-Order Dispatch · Germany</div>
-      <p class="pcard-desc">Interactive merit-order dispatch simulator for the German power market. Models 40 generation assets across wind, solar, hydro, biomass, coal and gas with short-run marginal cost stacking, 10 demand scenarios, plant outage simulation, and an adjustable EU ETS carbon price for coal-to-gas fuel switching analysis.</p>
-      <div class="pcard-kpis">
-        <span class="pill a">40 Generation Assets</span>
-        <span class="pill g">10 Demand Scenarios</span>
-        <span class="pill a">Live SRMC Stack</span>
-        <span class="pill m">EU ETS Integrated</span>
-        <span class="pill">Coal-to-Gas Switching</span>
-      </div>
-      <div class="pcard-tools">
-        <span class="tool">JavaScript</span><span class="tool">Chart.js</span>
-        <span class="tool">Merit-order model</span><span class="tool">SRMC analysis</span>
-        <span class="tool">EU ETS data</span>
-      </div>
-    </div>
-    <div class="pcard-side">
-      <div class="pcard-links">
-        <span class="plink p">↗ Live simulator</span>
-        <a class="plink s" href="https://github.com/felixokumo1-stack/european-power-market-analyzer" target="_blank" onclick="event.stopPropagation()">⌥ GitHub</a>
-      </div>
-      <div class="pcard-status status-done">Complete</div>
-    </div>
-  </a>
-
-  <!-- PLACEHOLDER 05 -->
-  <div class="pcard dim">
-    <div class="pcard-cs">
-      <div class="cs-n">04</div>
-      <div class="cs-t"><strong>Next Project</strong>In progress — details coming soon</div>
-    </div>
-  </div>
-
-</div>
+<section class="band deep" id="experience">
+ <h2>Experience</h2>
+ <ol class="jobs">
+  <li><p>Oct 2026 to today</p><div><h3>Working Student, Performance Engineering</h3><p>ACCURE Battery Intelligence, Aachen</p><p>Analyse operating data from battery storage systems and support performance benchmarking.</p></div></li>
+  <li><p>Mar 2023 to Jun 2025</p><div><h3>Field Service Engineer</h3><p>Mantrac Ghana, Caterpillar dealer, Tarkwa</p><p>Diagnosed and tested mining equipment, traced the causes of repeat failures and connected machines to remote monitoring.</p></div></li>
+  <li><p>Jul 2021 to Mar 2023</p><div><h3>Maintenance Officer</h3><p>Quantum LPG Logistics, Tema</p><p>Joined shortly before commissioning, as second in command to the supervisor. Coordinated the tank farm and pump house, and wrote relief valve procedures.</p></div></li>
+  <li><p>Oct 2020 to Jul 2021</p><div><h3>Parts and Logistics Coordinator</h3><p>Mantrac Ghana, Takoradi</p><p>Kept workshop bays supplied with the right parts and tracked delayed jobs.</p></div></li>
+ </ol>
+ <div class="edu"><div><h3>M.Sc. Mechanical Engineering</h3><p>Ruhr University Bochum, since October 2025. Sustainable Energy Systems and Circular Process Engineering. Expected completion in autumn 2027.</p></div>
+ <div><h3>B.Sc. Mechanical Engineering, First Class</h3><p>University of Mines and Technology, Tarkwa, 2016 to 2020.</p></div></div>
 </section>
+</main>
 
-<div class="divider"></div>
-
-<!-- ── EDUCATION & CERTS ───────────────────────────────────── -->
-<section id="certs">
-<div class="container fade-up">
-  <div class="sec-label">Credentials</div>
-  <h2 class="sec-title">Education &amp; Certifications</h2>
-
-  <div class="edu-grid">
-    <div class="edu-card">
-      <div class="edu-deg">MSc Mechanical Engineering</div>
-      <div class="edu-detail">
-        Sustainable Energy Systems &amp; Circular Process Engineering<br>
-        <strong>Ruhr University Bochum</strong> · Oct 2025 – Present
-      </div>
-    </div>
-    <div class="edu-card grn">
-      <div class="edu-deg">BSc Mechanical Engineering</div>
-      <div class="edu-detail">
-        University of Mines and Technology (UMaT)<br>
-        <strong>Tarkwa, Ghana</strong> · Sep 2016 – Aug 2020
-      </div>
-    </div>
-  </div>
-
-  <div class="certs-grid">
-    <div class="cert"><div class="cert-name">Principles of PV Systems</div><div class="cert-org">GREEN Solar Academy · 2024</div></div>
-    <div class="cert"><div class="cert-name">Energy Efficiency Fundamentals</div><div class="cert-org">Schneider Electric University · 2024</div></div>
-    <div class="cert"><div class="cert-name">Energy Utilization and Storage</div><div class="cert-org">RES4CITY Project · 2025</div></div>
-    <div class="cert"><div class="cert-name">Introduction to Project Management</div><div class="cert-org">IBM / Coursera · 2023</div></div>
-    <div class="cert"><div class="cert-name">Enterprise Design Thinking Practitioner</div><div class="cert-org">IBM · 2023</div></div>
-    <div class="cert"><div class="cert-name">Energy Systems &amp; Policy</div><div class="cert-org">Student Energy Career Training · 2023</div></div>
-  </div>
-</div>
-</section>
-
-<div class="divider"></div>
-
-<!-- ── CONTACT ────────────────────────────────────────────── -->
-<section id="contact">
-<div class="container fade-up">
-  <div class="contact-grid">
-    <div>
-      <div class="c-label">Get in touch</div>
-      <h2 class="c-title">Let's connect</h2>
-      <p class="c-text">Open to conversations about energy systems research, collaboration on engineering projects, or graduate and internship opportunities in sustainable energy or industrial decarbonisation.</p>
-      <a class="c-detail" href="mailto:felix.1.okumo@gmail.com"><span class="c-icon">✉</span>felix.1.okumo@gmail.com</a>
-      <a class="c-detail" href="tel:+4915757199705"><span class="c-icon">📞</span>+49 157 5719 9705</a>
-      <a class="c-detail" href="https://linkedin.com/in/felix-okumo" target="_blank"><span class="c-icon">in</span>linkedin.com/in/felix-okumo</a>
-      <a class="c-detail" href="https://github.com/felixokumo1-stack" target="_blank"><span class="c-icon">⌥</span>github.com/felixokumo1-stack</a>
-    </div>
-    <div class="c-actions">
-      <a class="ca ca-solid" href="mailto:felix.1.okumo@gmail.com">✉ Send an email</a>
-      <a class="ca ca-out" href="https://linkedin.com/in/felix-okumo" target="_blank">↗ LinkedIn profile</a>
-      <a class="ca ca-out" href="https://github.com/felixokumo1-stack" target="_blank">⌥ GitHub repositories</a>
-    </div>
-  </div>
-</div>
-</section>
-
-<footer>
-  <div class="foot-l">© 2026 Felix Okumo · MSc Mechanical Engineering · Ruhr University Bochum · Bochum, Germany</div>
-  <a class="foot-r" href="#hero">↑ Top</a>
-</footer>
+<footer class="band petrol" id="contact"><h2>Get in touch</h2><p class="lede">I am based in Bochum, Germany, and always glad to talk about machines, process plants and energy systems.</p>
+<div class="btns"><a href="mailto:felix.1.okumo@gmail.com">felix.1.okumo@gmail.com</a><a href="https://linkedin.com/in/felix-okumo">LinkedIn</a><a href="https://github.com/felixokumo1-stack">GitHub</a></div></footer>
 
 <script>
-const obs = new IntersectionObserver(entries => {
-  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-}, { threshold: 0.06 });
-document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
+{
+const D={"load_kw":[2.7,2.7,2.7,2.7,2.7,5.4,18.3,42.7,51.5,46.1,46.1,46.1,46.1,43.6,43.8,39.8,38.5,43.9,44.5,42.4,37.0,21.2,8.1,5.4,2.7,2.7,2.7,2.7,2.7,5.4,18.3,42.7,51.5,46.1,46.1,46.1,46.1,43.6,43.8,39.8,38.5,43.9,44.5,42.4,37.0,21.2,8.1,5.4,2.7,2.7,2.7,2.7,2.7,5.4,18.3,42.7,51.5,46.1,46.1,46.1,46.1,43.6,43.8,39.8,38.5,43.9,44.5,42.4,37.0,21.2,8.1,5.4,2.7,2.7,2.7,2.7,2.7,5.4,18.3,42.7,51.5,46.1,46.1,46.1,46.1,43.6,43.8,39.8,38.5,43.9,44.5,42.4,37.0,21.2,8.1,5.4],"pv_kw":[0.0,0.0,0.0,0.0,0.0,0.0,3.5,18.3,42.9,51.0,70.2,68.7,48.0,52.8,38.1,37.5,13.5,6.7,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.3,12.0,15.8,10.7,13.0,12.4,10.7,12.5,12.0,5.1,4.0,4.6,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.9,24.2,43.3,59.8,61.2,67.6,62.2,66.9,64.9,44.4,24.5,8.1,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,28.6,48.9,59.2,63.4,73.8,78.5,59.0,37.9,32.0,11.8,6.5,0.1,0.0,0.0,0.0,0.0,0.0],"wind_kw":[11.1,12.9,13.9,13.4,14.4,14.4,14.4,14.9,15.4,14.9,13.4,11.9,11.5,13.4,17.0,23.2,29.1,30.7,32.4,29.9,28.4,25.3,15.4,17.0,19.3,22.5,23.9,21.3,18.1,14.4,17.0,22.5,27.6,26.8,20.6,15.9,14.4,13.9,11.9,12.9,16.4,18.7,14.9,16.4,20.6,24.6,11.9,11.9,11.5,14.9,18.1,18.7,15.4,12.4,13.4,14.4,14.9,14.4,19.3,16.4,17.0,20.6,23.2,27.6,27.6,25.3,29.1,33.3,34.2,35.1,26.8,29.9,33.3,41.7,44.9,41.7,33.3,26.8,26.8,26.8,26.8,28.4,25.3,25.3,25.3,37.8,37.8,42.8,43.8,46.9,47.5,47.5,47.5,47.5,24.6,23.2],"batt_dis_kw":[0.0,0.0,0.0,0.0,0.0,0.0,0.5,9.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6.5,12.0,12.5,8.6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,8.2,8.1,8.5,12.5,17.9,21.1,17.2,19.8,21.8,18.1,20.5,29.6,26.0,3.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10.5,15.3,9.1,2.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"diesel_kw":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]};
+const $=i=>document.getElementById(i),set=(e,o)=>{for(const k in o)e.setAttribute(k,o[k])},all=s=>[...document.querySelectorAll(s)];
+/* engine: slider-crank and four-stroke cycle */
+const engine=t=>{const a=t*2.2,R=42,L=118,cx=180,cy=238,px=cx+R*Math.sin(a),py=cy-R*Math.cos(a),wy=py-Math.sqrt(L*L-(px-cx)**2),top=wy-32;
+ $('pis').setAttribute('transform',`translate(0 ${top})`);set($('rod'),{d:`M${cx} ${wy}L${px} ${py}`});set($('web'),{d:`M${cx} ${cy}L${px} ${py}`});set($('pin'),{cx:px,cy:py});
+ const c=(a/Math.PI)%4,s=Math.floor(c),lift=k=>s===k?9*Math.sin(Math.PI*(c-k)):0;
+ $('vin').setAttribute('transform',`translate(0 ${lift(0)})`);$('vex').setAttribute('transform',`translate(0 ${lift(3)})`);
+ set($('gas'),{height:Math.max(0,top-40),opacity:s===2?1-.55*(c-2):s===3?.45*(4-c):s===1?.12+.2*(c-1):.12})};
+const plant=t=>{const y=262+2.5*Math.sin(t*1.3),q=2.5*Math.sin(t*2);set($('liq'),{d:`M170 ${y}Q190 ${y-q*2} 210 ${y}T250 ${y}V310H170Z`});$('vane').setAttribute('transform',`rotate(${t*150%360} 88 310)`);
+ const h=20+66*(.5-.5*Math.cos(t*.35));set($('bat'),{y:321-h,height:h});$('rot').setAttribute('transform',`translate(202 118) rotate(${t*48%360})`);
+ all('.f').forEach(e=>e.style.strokeDashoffset=-t*28);all('.r').forEach(e=>e.style.strokeDashoffset=(e.getAttribute('d')[1]==='2'||e.getAttribute('d').startsWith('M0')||e.getAttribute('d').startsWith('M368'))?t*28:-t*28)};
+/* planetary gears: sun 18, planets 12, fixed ring 42 */
+const S=18,P=12,Z=42,m=5,T=Math.PI*2;
+const teeth=(n,s)=>{let p='';for(let i=0;i<n;i++)for(const[o,r]of[[-.29,-1.15*s],[-.14,.95*s],[.14,.95*s],[.29,-1.15*s]]){const a=(i+o)/n*T,q=n*m/2+r*m;p+=(p?'L':'M')+(q*Math.cos(a)).toFixed(2)+' '+(q*Math.sin(a)).toFixed(2)}return p+'Z'};
+$('gear').innerHTML=`<path fill="var(--ink)" fill-rule="evenodd" d="M126 0A126 126 0 1 0 -126 0A126 126 0 1 0 126 0Z${teeth(Z,-1)}"/><g id="sun"><path fill="var(--sun)" d="${teeth(S,1)}"/><circle r="13" fill="#fff"/><path d="M0 -13V-20" stroke="var(--ink)" stroke-width="4"/></g>`+[0,1,2].map(i=>`<g id="p${i}"><path fill="var(--teal)" d="${teeth(P,1)}"/><circle r="8" fill="#fff"/><path d="M0 -8V-15" stroke="#fff" stroke-width="3"/></g>`).join('');
+const gear=t=>{const f=t*.35,th=(S+Z)/S*f,d=180/Math.PI,c=(S+P)*m/2;$('sun').setAttribute('transform',`rotate(${th*d})`);
+ for(let k=0;k<3;k++){const a=f+k*T/3,w=a+Math.PI+(S*(a-th)-Math.PI)/P;$('p'+k).setAttribute('transform',`translate(${c*Math.cos(a)} ${c*Math.sin(a)}) rotate(${w*d})`)}};
+/* chart */
+const K=[['wind_kw','Wind','#1b6f73',72,'#fff'],['pv_kw','Solar','#ff8f5e',58,'#0c2b2f'],['batt_dis_kw','Battery','#7cc4b8',37,'#0c2b2f'],['diesel_kw','Diesel','#93a5a3']],M=122,ch=$('chart');
+const draw=()=>{const W=ch.clientWidth,H=ch.clientHeight,x=i=>i*W/95,y=v=>H-v*H/M;let low=Array(96).fill(0),o='',lab='';
+ for(const[k,n,c,h,tc]of K){const hi=low.map((v,i)=>v+D[k][i]);o+=`<path fill="${c}" d="M${hi.map((v,i)=>x(i)+' '+y(v)).join('L')}L${low.map((v,i)=>x(i)+' '+y(v)).reverse().join('L')}Z"/>`;if(h)lab+=`<i style="left:${h/95*100}%;bottom:${(n==='Solar'?low[h]*.3+hi[h]*.7:(low[h]+hi[h])/2)/M*100}%;color:${tc}">${n}</i>`;low=hi}
+ o+=`<path fill="none" stroke="#0c2b2f" stroke-width="3" d="M${D.load_kw.map((v,i)=>x(i)+' '+y(v)).join('L')}"/><path id="cur" stroke="#0c2b2f" stroke-width="2" stroke-dasharray="4 4"/>`;
+ ch.innerHTML=`<svg role="img" aria-label="Modelled wind, solar and battery power against demand over four days">${o}</svg>${lab}<i style="left:${34/95*100}%;bottom:${(Math.max(...D.load_kw.slice(26,46))+9)/M*100}%">Demand</i>`;hour(+$('hour').value)};
+const hour=h=>{const X=h/95*ch.clientWidth;$('cur')&&set($('cur'),{d:`M${X} 0V${ch.clientHeight}`});const n=v=>Math.round(D[v][h])+' kW';
+ $('read').innerHTML=`<b>Day ${Math.floor(h/24)+1}, ${String(h%24).padStart(2,'0')}:00</b><span>Demand ${n('load_kw')}</span><span>Wind ${n('wind_kw')}</span><span>Solar ${n('pv_kw')}</span><span>Battery ${n('batt_dis_kw')}</span><span>Diesel ${n('diesel_kw')}</span>`};
+const size=new ResizeObserver(draw);size.observe(ch);
+let held=false;$('hour').addEventListener('input',e=>{held=true;hour(+e.target.value)});
+/* clock */
+let on=!matchMedia('(prefers-reduced-motion:reduce)').matches,t=.9,last=0,hf=14;const seen=new Set;
+const eye=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?seen.add(e.target.id||'scene'):seen.delete(e.target.id||'scene')));[document.querySelector('.scene'),$('gear'),ch].forEach(e=>eye.observe(e));
+const paint=()=>{engine(t);plant(t);gear(t)};
+const tick=now=>{if(!on)return;const dt=Math.min(.05,(now-last)/1000||0);last=now;t+=dt;if(seen.has('scene')){engine(t);plant(t)}if(seen.has('gear'))gear(t);
+ if(seen.has('chart')&&!held){const o=Math.floor(hf);hf=(hf+dt*3)%96;if(Math.floor(hf)!==o){$('hour').value=Math.floor(hf);hour(Math.floor(hf))}}requestAnimationFrame(tick)};
+const label=()=>{$('play').textContent=on?'Pause animation':'Play animation';document.body.classList.toggle('paused',!on)};
+$('play').addEventListener('click',()=>{on=!on;if(on)held=false,hf=+$('hour').value;label();if(on){last=0;requestAnimationFrame(tick)}});
+paint();label();if(on)requestAnimationFrame(tick);
+}
 </script>
 </body>
 </html>

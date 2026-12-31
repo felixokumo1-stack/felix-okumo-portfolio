@@ -28,7 +28,7 @@ h3{font-size:21px;line-height:1.25;font-weight:750;letter-spacing:-.005em}
 .small{font-size:15px}
 nav{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:0 26px;background:var(--petrol);color:#fff;padding:8px max(20px,calc(50vw - 600px))}
 nav a{padding:10px 0;text-decoration:none}nav a:hover{text-decoration:underline}nav a:first-child{font-weight:800;margin-right:auto}
-button{font:600 15px/1 inherit;font-family:inherit;color:inherit;background:none;border:2px solid currentColor;min-height:44px;padding:0 14px;cursor:pointer}
+nav .all{border:2px solid var(--sun);padding:8px 14px;font-weight:650}
 /* hero */
 .hero{padding-top:0;padding-bottom:0}
 .top{display:grid;grid-template-columns:minmax(0,1fr) clamp(260px,35vw,520px);gap:28px clamp(28px,5vw,70px);align-items:center;margin-right:calc(0px - max(20px,50vw - 600px))}.words{padding:32px 0}
@@ -83,14 +83,14 @@ button{font:600 15px/1 inherit;font-family:inherit;color:inherit;background:none
  .two{grid-template-columns:minmax(0,1fr)}.two svg{max-width:360px;margin:auto}
  .plant{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 14px}.unit:nth-child(1){grid-area:1/1}.unit:nth-child(2){grid-area:1/2}.unit:nth-child(3){grid-area:2/1/3/3}.unit:nth-child(4){grid-area:3/1/4/3}.unit:nth-child(5){grid-area:4/1/5/3}
  .unit:not(.out)::after{left:calc(50% - 3px);top:100%;width:6px;height:36px;background:radial-gradient(circle,var(--ink) 2.5px,transparent 3px) 0 0/6px 12px;animation-name:down}
- .rows li,.jobs li{grid-template-columns:minmax(0,1fr)}nav{gap:0 18px;position:static}.chart i{font-size:13px}nav a:not(:first-child){font-size:15px}.path{font-size:14px}
+ .rows li,.jobs li{grid-template-columns:minmax(0,1fr)}nav{gap:0 16px;position:static;padding-bottom:12px}nav a:first-child{width:100%}nav .all{margin-left:auto}.chart i{font-size:13px}nav a:not(:first-child){font-size:15px}.path{font-size:14px}
 }
 @keyframes down{to{background-position:0 12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav aria-label="Main"><a href="#top">Felix Okumo</a><a href="#projects">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a><button id="play" type="button">Pause animation</button></nav>
+<nav aria-label="Main"><a href="#top">Felix Okumo</a><a href="#projects">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a class="all" href="/projects/">All projects</a></nav>
 
 <header class="band petrol hero" id="top">
  <div class="top">
@@ -222,14 +222,15 @@ const hour=h=>{const X=h/95*ch.clientWidth;$('cur')&&set($('cur'),{d:`M${X} 0V${
 const size=new ResizeObserver(draw);size.observe(ch);
 let held=false;$('hour').addEventListener('input',e=>{held=true;hour(+e.target.value)});
 /* clock */
-let on=!matchMedia('(prefers-reduced-motion:reduce)').matches,t=.9,last=0,hf=14;const seen=new Set;
+const calm=matchMedia('(prefers-reduced-motion:reduce)');let on=!calm.matches,t=.9,last=0,hf=14;const seen=new Set;
 const eye=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?seen.add(e.target.id||'scene'):seen.delete(e.target.id||'scene')));[document.querySelector('.scene'),$('gear'),ch].forEach(e=>eye.observe(e));
 const paint=()=>{engine(t);plant(t);gear(t)};
 const tick=now=>{if(!on)return;const dt=Math.min(.05,(now-last)/1000||0);last=now;t+=dt;if(seen.has('scene')){engine(t);plant(t)}if(seen.has('gear'))gear(t);
  if(seen.has('chart')&&!held){const o=Math.floor(hf);hf=(hf+dt*3)%96;if(Math.floor(hf)!==o){$('hour').value=Math.floor(hf);hour(Math.floor(hf))}}requestAnimationFrame(tick)};
-const label=()=>{$('play').textContent=on?'Pause animation':'Play animation';document.body.classList.toggle('paused',!on)};
-$('play').addEventListener('click',()=>{on=!on;if(on)held=false,hf=+$('hour').value;label();if(on){last=0;requestAnimationFrame(tick)}});
-paint();label();if(on)requestAnimationFrame(tick);
+/* visitors whose device asks for reduced motion see everything still */
+const rest=()=>document.body.classList.toggle('paused',!on);
+calm.addEventListener('change',()=>{on=!calm.matches;rest();if(on){last=0;requestAnimationFrame(tick)}});
+paint();rest();if(on)requestAnimationFrame(tick);
 }
 </script>
 </body>

@@ -1,0 +1,3 @@
+# Old copies of two project pages now lead to the current pages
+/projects/01-pv-dashboard/* https://felix-pv-investment-dashboard.netlify.app/ 301
+/projects/02-microgrid/* https://microgrid-adafoah.netlify.app/ 301

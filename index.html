@@ -62,6 +62,7 @@ button{font:600 15px/1 inherit;font-family:inherit;color:inherit;background:none
 .big{font-size:clamp(30px,3.6vw,44px);line-height:1.05;font-weight:800;letter-spacing:-.02em}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:24px 40px;margin-top:32px}
 .facts div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.chp{display:block;margin-top:clamp(40px,5vw,72px);background:var(--petrol);color:#fff;text-decoration:none}.chp img{display:block;width:100%;height:auto}.chp div{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr) auto;gap:10px 40px;align-items:start;padding:8px clamp(20px,3vw,40px) clamp(24px,3vw,36px)}.chp h3{font-size:clamp(22px,2vw,28px);line-height:1.15}.chp p{margin:0}.chp b{text-decoration:underline;text-underline-offset:4px;white-space:nowrap}@media(max-width:860px){.chp div{grid-template-columns:minmax(0,1fr)}.chp img{height:230px;object-fit:cover;object-position:42% 50%}}
 .rows{margin-top:clamp(36px,5vw,64px);border-top:2px solid var(--ink)}
 .rows li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) minmax(0,.8fr);gap:8px 40px;padding:24px 0;border-bottom:1px solid var(--line)}
 .sun .rows li{border-color:#9dbab5}.rows p{margin:0}
@@ -152,10 +153,10 @@ button{font:600 15px/1 inherit;font-family:inherit;color:inherit;background:none
   <div class="unit out"><p class="big">276,000 t</p><p>methanol a year, with 89.8% of the carbon used</p></div>
  </div>
  <p class="lede">Power price decides the result. Methanol costs €1,640 per tonne at €60/MWh, and about €1,003 with €25/MWh power, oxygen sales and a heat pump.</p>
+ <a class="chp" href="https://felixokumo-biomass-chp.netlify.app"><img src="assets/biomass-plant.jpg" width="1800" height="690" loading="lazy" alt="Cutaway 3D view of a wood gasification plant, from the forest and chip store to the gasifier, engine, heat store and homes"><div><h3>Wood chips in at one end, warm homes at the other</h3><p>My design for a district heating plant turns 5 MW of wood into 1.29 MW of electricity and 2.32 MW of heat. Walk through it in 3D, from the chip store to the homes, and see why it does not pay at this size.</p><p><b>Walk through the plant</b></p></div></a>
  <ul class="rows">
   <li><h3>Electricity or hydrogen for industrial heat?</h3><p>For low-temperature steam, electric heat beats gas by 2040: €87.2 against €94.5 per MWh. Carbon and power prices matter more than the hydrogen price.</p><p class="small">Lead author, team of four. Chair of Energy Systems and Energy Economics, Ruhr University Bochum</p></li>
   <li><h3>Aviation fuel from cement plant CO₂</h3><p>I built the mass and energy balances for three plant designs. Joining the plants saves energy, but does not cut direct fossil carbon.</p><p class="small">Sole owner of the system model and life cycle inventory. Circular Process Engineering, Ruhr University Bochum</p></li>
-  <li><h3>Biomass heat and power plant</h3><p>My design for a district heating plant turns 5 MW of biomass fuel into 1.29 MW of net electricity and 2.32 MW of heat, about 72% of the fuel energy. It uses a dual fluidised bed gasifier and a gas engine. At this size, it does not pay under 2025 German support.</p><p class="small">Independent project. I built the Aspen Plus model and the cost model, and made the design choices.</p></li>
  </ul>
 </section>
 
